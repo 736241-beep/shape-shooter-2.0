@@ -1,0 +1,892 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Download 3D FPS Survival Game</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            margin: 0;
+            padding: 0;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            max-width: 600px;
+            margin: 20px;
+        }
+        
+        h1 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 2.5em;
+            font-weight: 700;
+        }
+        
+        .subtitle {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 1.2em;
+        }
+        
+        .game-info {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 25px 0;
+            border-left: 5px solid #667eea;
+        }
+        
+        .features {
+            text-align: left;
+            margin: 20px 0;
+        }
+        
+        .features ul {
+            list-style: none;
+            padding: 0;
+        }
+        
+        .features li {
+            padding: 8px 0;
+            padding-left: 25px;
+            position: relative;
+        }
+        
+        .features li::before {
+            content: "🎮";
+            position: absolute;
+            left: 0;
+        }
+        
+        .download-btn {
+            background: linear-gradient(45deg, #667eea, #764ba2);
+            color: white;
+            padding: 15px 40px;
+            border: none;
+            border-radius: 50px;
+            font-size: 1.2em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: inline-block;
+            margin: 20px 10px;
+            box-shadow: 0 8px 25px rgba(102, 126, 234, 0.3);
+        }
+        
+        .download-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 12px 35px rgba(102, 126, 234, 0.4);
+        }
+        
+        .download-btn:active {
+            transform: translateY(-1px);
+        }
+        
+        .instructions {
+            background: #fff3cd;
+            border: 1px solid #ffeaa7;
+            border-radius: 10px;
+            padding: 20px;
+            margin-top: 25px;
+            text-align: left;
+        }
+        
+        .instructions h3 {
+            color: #856404;
+            margin-top: 0;
+        }
+        
+        .instructions p {
+            color: #856404;
+            margin: 10px 0;
+        }
+        
+        .tech-stack {
+            margin-top: 25px;
+            padding: 15px;
+            background: #e3f2fd;
+            border-radius: 10px;
+        }
+        
+        .tech-stack h3 {
+            color: #1565c0;
+            margin: 0 0 10px 0;
+        }
+        
+        .tech-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        
+        .tech-tag {
+            background: #1976d2;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 500;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🎯 3D FPS Survival Game</h1>
+        <p class="subtitle">A thrilling browser-based survival shooter built with Three.js</p>
+        
+        <div class="game-info">
+            <h3>Game Features</h3>
+            <div class="features">
+                <ul>
+                    <li>Full 3D first-person shooter experience</li>
+                    <li>Physics-based movement and combat</li>
+                    <li>Multiple enemy types with different abilities</li>
+                    <li>Dynamic terrain with cover objects</li>
+                    <li>Real-time audio effects</li>
+                    <li>Responsive controls (WASD + Mouse)</li>
+                </ul>
+            </div>
+        </div>
+        
+        <a href="#" class="download-btn" id="downloadBtn">📥 Download Game</a>
+        
+        <div class="instructions">
+            <h3>📋 How to Play</h3>
+            <p><strong>Controls:</strong></p>
+            <p>• WASD - Move around</p>
+            <p>• Mouse - Look around</p>
+            <p>• Click - Shoot</p>
+            <p>• Space - Jump</p>
+            <p><strong>Setup:</strong> Download the file and open it in any modern web browser. No additional setup required!</p>
+        </div>
+        
+        <div class="tech-stack">
+            <h3>🛠️ Built With</h3>
+            <div class="tech-tags">
+                <span class="tech-tag">Three.js</span>
+                <span class="tech-tag">Cannon.js</span>
+                <span class="tech-tag">Tone.js</span>
+                <span class="tech-tag">HTML5</span>
+                <span class="tech-tag">JavaScript</span>
+                <span class="tech-tag">WebGL</span>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // The game code to be downloaded
+        const gameCode = `<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8" />
+   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+   <title>3D FPS Survival</title>
+   <style>
+       body {
+           margin: 0;
+           overflow: hidden;
+           background-color: #1a1a1a;
+           color: #fff;
+           font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+           user-select: none;
+           cursor: none; /* Hide the default cursor */
+       }
+       #game-container {
+           position: relative;
+           width: 100vw;
+           height: 100vh;
+       }
+       canvas {
+           display: block;
+       }
+       #ui {
+           position: absolute;
+           top: 20px;
+           left: 20px;
+           font-size: 1.2rem;
+           display: flex;
+           flex-direction: column;
+           gap: 10px;
+           pointer-events: none;
+           text-shadow: 2px 2px 4px #000;
+       }
+       #message-box {
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           transform: translate(-50%, -50%);
+           padding: 20px 40px;
+           background-color: rgba(0, 0, 0, 0.7);
+           border-radius: 10px;
+           text-align: center;
+           font-size: 2rem;
+           font-weight: bold;
+           display: none;
+           pointer-events: none;
+           user-select: text;
+       }
+       #crosshair {
+           position: absolute;
+           top: 50%;
+           left: 50%;
+           width: 2px;
+           height: 2px;
+           transform: translate(-50%, -50%);
+           background-color: white;
+           border-radius: 50%;
+           box-shadow: 0 0 10px rgba(255, 255, 255, 0.5);
+           pointer-events: none;
+       }
+       .damage-flash {
+           position: absolute;
+           top: 0;
+           left: 0;
+           width: 100%;
+           height: 100%;
+           background-color: rgba(255, 0, 0, 0.5);
+           pointer-events: none;
+           animation: flash 0.2s ease-out;
+       }
+       @keyframes flash {
+           from { opacity: 1; }
+           to { opacity: 0; }
+       }
+   </style>
+</head>
+<body>
+   <div id="game-container">
+       <canvas id="game-canvas"></canvas>
+       <div id="ui">
+           <div id="health">Health: 100</div>
+           <div id="score">Score: 0</div>
+       </div>
+       <div id="message-box"></div>
+       <div id="crosshair"></div>
+   </div>
+
+
+   <!-- Import three.js and cannon.js from CDNs -->
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/cannon.js/0.6.2/cannon.min.js"></script>
+   <script src="https://cdnjs.cloudflare.com/ajax/libs/tone/14.8.49/Tone.min.js"></script>
+
+
+   <script>
+       // Global variables for the game state
+       let scene, camera, renderer;
+       let world, playerBody;
+       let enemies = []; // Now stores objects with { mesh, body, health, speed }
+       let score = 0;
+       let health = 100;
+       let isGameRunning = false;
+       let lastSpawnTime = 0;
+       const spawnInterval = 3000; // Spawn new enemy every 3 seconds
+       let groundMesh, groundBody;
+
+
+       // UI elements
+       const healthUI = document.getElementById('health');
+       const scoreUI = document.getElementById('score');
+       const messageBox = document.getElementById('message-box');
+       const gameContainer = document.getElementById('game-container');
+
+
+       // Physics variables
+       const timeStep = 1 / 60;
+       const mapSize = 50;
+
+
+       // Player movement state
+       const keys = {};
+       let canJump = true;
+       let isShooting = false;
+       let lastShotTime = 0;
+       const shotDelay = 150; // Delay between shots in milliseconds for automatic fire
+
+
+       // Sound variables
+       const shootSynth = new Tone.PolySynth(Tone.Synth, {
+           oscillator: { type: 'sine' },
+           envelope: {
+               attack: 0.005,
+               decay: 0.1,
+               sustain: 0.0,
+               release: 0.2,
+           }
+       }).toDestination();
+
+
+       const hitSynth = new Tone.Synth({
+           oscillator: { type: 'square' },
+           envelope: {
+               attack: 0.001,
+               decay: 0.1,
+               sustain: 0.0,
+               release: 0.1,
+           }
+       }).toDestination();
+
+
+       // --- Game Initialization ---
+       function init() {
+           // Set up the scene
+           scene = new THREE.Scene();
+           scene.background = new THREE.Color(0x87ceeb); // A nice light blue for the sky
+
+
+           // Set up the camera
+           camera = new THREE.PerspectiveCamera(75, window.innerWidth / window.innerHeight, 0.1, 1000);
+           camera.position.set(0, 1.6, 0); // Player height
+
+
+           // Set up the renderer
+           const canvas = document.getElementById('game-canvas');
+           renderer = new THREE.WebGLRenderer({ canvas });
+           renderer.setSize(window.innerWidth, window.innerHeight);
+           renderer.shadowMap.enabled = true;
+
+
+           // Set up Cannon.js physics world
+           world = new CANNON.World();
+           world.gravity.set(0, -9.82, 0);
+
+
+           // Set up the environment with a sun and the original flat terrain
+           setupEnvironment();
+           // Add the new cover objects
+           addCoverObjects();
+
+
+           // Add lighting
+           const ambientLight = new THREE.AmbientLight(0xffffff, 0.5);
+           scene.add(ambientLight);
+          
+           // Add a "Sun" as a bright directional light source
+           const sunLight = new THREE.DirectionalLight(0xffddaa, 1.5);
+           sunLight.position.set(20, 30, 10);
+           sunLight.castShadow = true;
+           scene.add(sunLight);
+
+
+           // Player's physics body
+           const playerShape = new CANNON.Sphere(0.5);
+           playerBody = new CANNON.Body({ mass: 5, shape: playerShape, linearDamping: 0.9 });
+          
+           // Listen for collisions on the player body
+           playerBody.addEventListener('collide', (event) => {
+               const collidedBody = event.body;
+               const contact = event.contact;
+
+
+               // Check for a collision with the ground
+               if (collidedBody === groundBody) {
+                   const contactNormal = new CANNON.Vec3();
+                   // Get the contact normal from the event
+                   if (contact.bi.id === playerBody.id) {
+                       contact.ni.negate(contactNormal);
+                   } else {
+                       contact.ni.copy(contactNormal);
+                   }
+                  
+                   // A contact normal with a high positive Y value means we are on the ground
+                   if (contactNormal.y > 0.5) {
+                       canJump = true;
+                   }
+               }
+              
+               // Find the enemy associated with the body
+               const enemy = enemies.find(e => e.body === collidedBody);
+               if (enemy) {
+                   // Collision with an enemy
+                   if (isGameRunning) {
+                       damagePlayer(5);
+                   }
+               }
+           });
+           world.addBody(playerBody);
+
+
+           // Initial game state setup
+           showIntroMessage();
+           addEventListeners();
+       }
+
+
+       // --- Game Logic Functions ---
+      
+       function setupEnvironment() {
+           // Create a flat ground plane
+           const groundGeometry = new THREE.PlaneGeometry(mapSize, mapSize);
+           const groundMaterial = new THREE.MeshPhongMaterial({ color: 0x335533, side: THREE.DoubleSide });
+           groundMesh = new THREE.Mesh(groundGeometry, groundMaterial);
+           groundMesh.rotation.x = -Math.PI / 2;
+           groundMesh.receiveShadow = true;
+           scene.add(groundMesh);
+          
+           // Create Cannon.js Plane shape for the ground
+           const groundShape = new CANNON.Plane();
+           groundBody = new CANNON.Body({ mass: 0 }); // Mass 0 makes it static
+           groundBody.addShape(groundShape);
+           groundBody.quaternion.setFromAxisAngle(new CANNON.Vec3(1, 0, 0), -Math.PI / 2); // Rotate to be horizontal
+           world.addBody(groundBody);
+       }
+
+
+       function addCoverObjects() {
+           // Add some rocks
+           const numRocks = 20;
+           for (let i = 0; i < numRocks; i++) {
+               // Use a Dodecahedron to represent a rock
+               const rockGeometry = new THREE.DodecahedronGeometry(Math.random() * 2 + 0.5);
+               const rockMaterial = new THREE.MeshStandardMaterial({ color: 0x888888, flatShading: true });
+               const rockMesh = new THREE.Mesh(rockGeometry, rockMaterial);
+
+
+               // Create a physics body for the rock
+               const rockShape = new CANNON.Sphere(rockGeometry.parameters.radius);
+               const rockBody = new CANNON.Body({ mass: 0, shape: rockShape }); // Mass 0 makes it a static obstacle
+
+
+               // Randomly position the rock on the map
+               const x = (Math.random() - 0.5) * (mapSize - 5);
+               const z = (Math.random() - 0.5) * (mapSize - 5);
+               rockBody.position.set(x, rockGeometry.parameters.radius, z);
+
+
+               scene.add(rockMesh);
+               world.addBody(rockBody);
+               rockMesh.position.copy(rockBody.position);
+           }
+
+
+           // Add some bushes
+           const numBushes = 15;
+           for (let i = 0; i < numBushes; i++) {
+               // Use a Sphere to represent a bush
+               const bushGeometry = new THREE.SphereGeometry(Math.random() * 1.5 + 0.5, 8, 8);
+               const bushMaterial = new THREE.MeshStandardMaterial({ color: 0x228B22, flatShading: true });
+               const bushMesh = new THREE.Mesh(bushGeometry, bushMaterial);
+
+
+               // Create a physics body for the bush
+               const bushShape = new CANNON.Sphere(bushGeometry.parameters.radius);
+               const bushBody = new CANNON.Body({ mass: 0, shape: bushShape }); // Mass 0 makes it a static obstacle
+
+
+               // Randomly position the bush on the map
+               const x = (Math.random() - 0.5) * (mapSize - 5);
+               const z = (Math.random() - 0.5) * (mapSize - 5);
+               bushBody.position.set(x, bushGeometry.parameters.radius, z);
+
+
+               scene.add(bushMesh);
+               world.addBody(bushBody);
+               bushMesh.position.copy(bushBody.position);
+           }
+       }
+      
+       // Helper function to create a block (wall or obstacle)
+       function createBlock(x, z, width, depth, height, color) {
+           const blockGeometry = new THREE.BoxGeometry(width, height, depth);
+           const blockMaterial = new THREE.MeshPhongMaterial({ color: color });
+           const blockMesh = new THREE.Mesh(blockGeometry, blockMaterial);
+           blockMesh.position.set(x, 0, z); // Position relative to the center
+           scene.add(blockMesh);
+          
+           const blockShape = new CANNON.Box(new CANNON.Vec3(width/2, height/2, depth/2));
+           const blockBody = new CANNON.Body({ mass: 0 });
+           blockBody.addShape(blockShape);
+           blockBody.position.copy(blockMesh.position);
+           world.addBody(blockBody);
+       }
+
+
+       // Define enemy types with their properties
+       const enemyTypes = {
+           normal: { color: 0xff0000, speed: 3, health: 3 },
+           fast: { color: 0x00ff00, speed: 6, health: 1 },
+           tough: { color: 0x8a2be2, speed: 1.5, health: 10 }
+       };
+      
+       function spawnEnemy() {
+           // Randomly select an enemy type
+           const typeKeys = Object.keys(enemyTypes);
+           const randomKey = typeKeys[Math.floor(Math.random() * typeKeys.length)];
+           const type = enemyTypes[randomKey];
+
+
+           const enemyGeometry = new THREE.DodecahedronGeometry(0.7);
+           const enemyMaterial = new THREE.MeshStandardMaterial({ color: type.color, flatShading: true });
+           const enemyMesh = new THREE.Mesh(enemyGeometry, enemyMaterial);
+
+
+           const enemyShape = new CANNON.Sphere(0.7);
+           const enemyBody = new CANNON.Body({ mass: 1, shape: enemyShape });
+           enemyBody.linearDamping = 0.9;
+           enemyBody.angularDamping = 0.9;
+
+
+           // Spawn the enemy on the edge of the map, far from the player
+           const spawnDistance = 20; // Distance from the center
+           const spawnAngle = Math.random() * Math.PI * 2;
+           const spawnX = Math.cos(spawnAngle) * spawnDistance;
+           const spawnZ = Math.sin(spawnAngle) * spawnDistance;
+           const spawnPos = new CANNON.Vec3(spawnX, 5, spawnZ);
+           enemyBody.position.copy(spawnPos);
+
+
+           // Store enemy data in a single object
+           const enemy = {
+               mesh: enemyMesh,
+               body: enemyBody,
+               health: type.health,
+               speed: type.speed
+           };
+
+
+           enemies.push(enemy);
+           scene.add(enemy.mesh);
+           world.addBody(enemy.body);
+       }
+
+
+       function updateEnemies() {
+           for (let i = 0; i < enemies.length; i++) {
+               const enemy = enemies[i];
+
+
+               if (!enemy || !enemy.body) continue;
+
+
+               // Make enemies move towards the player
+               const playerPos = playerBody.position;
+               const enemyPos = enemy.body.position;
+               const direction = new CANNON.Vec3();
+               playerPos.vsub(enemyPos, direction);
+               direction.normalize();
+               enemy.body.velocity.copy(direction.scale(enemy.speed));
+
+
+               // Sync Three.js mesh with Cannon.js body
+               enemy.mesh.position.copy(enemy.body.position);
+               enemy.mesh.quaternion.copy(enemy.body.quaternion);
+           }
+       }
+
+
+       function damagePlayer(amount) {
+           health -= amount;
+           updateUI();
+           // Flash the screen red to indicate damage
+           const damageFlash = document.createElement('div');
+           damageFlash.className = 'damage-flash';
+           gameContainer.appendChild(damageFlash);
+           setTimeout(() => {
+               gameContainer.removeChild(damageFlash);
+           }, 200);
+
+
+           if (health <= 0) {
+               gameOver();
+           }
+       }
+
+
+       function shoot() {
+           if (!isGameRunning) return;
+
+
+           const now = Date.now();
+           if (now - lastShotTime < shotDelay) {
+               return; // Don't shoot if the delay hasn't passed
+           }
+           lastShotTime = now;
+
+
+           // Muzzle flash effect
+           const flashLight = new THREE.PointLight(0xffffff, 10, 2);
+           flashLight.position.copy(camera.position);
+           scene.add(flashLight);
+           setTimeout(() => {
+               scene.remove(flashLight);
+           }, 50);
+
+
+           // Play a shooting sound
+           shootSynth.triggerAttackRelease('C4', '8n');
+
+
+           // Get the direction the camera is looking
+           const raycaster = new THREE.Raycaster();
+           raycaster.setFromCamera(new THREE.Vector2(0, 0), camera);
+
+
+           // Find intersections with enemy meshes
+           const intersects = raycaster.intersectObjects(enemies.map(e => e.mesh));
+
+
+           if (intersects.length > 0) {
+               // An enemy was hit
+               const hitMesh = intersects[0].object;
+               const enemy = enemies.find(e => e.mesh === hitMesh);
+
+
+               if (enemy) {
+                   // Reduce enemy health
+                   enemy.health -= 1;
+                  
+                   // Play a hit sound
+                   hitSynth.triggerAttackRelease('G2', '16n');
+
+
+                   // Impact effect
+                   const impactEffect = new THREE.Mesh(new THREE.SphereGeometry(0.1, 8, 8), new THREE.MeshBasicMaterial({ color: 0xffa500 }));
+                   impactEffect.position.copy(intersects[0].point);
+                   scene.add(impactEffect);
+
+
+                   // Animate the effect
+                   const scale = { s: 0.1 };
+                   const animateImpact = () => {
+                       impactEffect.scale.set(scale.s, scale.s, scale.s);
+                       scale.s += 0.2;
+                       if (scale.s < 5) {
+                           requestAnimationFrame(animateImpact);
+                       } else {
+                           scene.remove(impactEffect);
+                       }
+                   };
+                   animateImpact();
+                  
+                   if (enemy.health <= 0) {
+                       // The enemy is defeated
+                       // Remove from the scene and physics world
+                       world.removeBody(enemy.body);
+                       scene.remove(enemy.mesh);
+
+
+                       // Remove from the enemies array
+                       const index = enemies.indexOf(enemy);
+                       if (index > -1) {
+                           enemies.splice(index, 1);
+                       }
+
+
+                       score += 10;
+                       updateUI();
+                   }
+               }
+           }
+       }
+
+
+       function updateUI() {
+           healthUI.textContent = \`Health: \${Math.max(0, health)}\`;
+           scoreUI.textContent = \`Score: \${score}\`;
+       }
+
+
+       function gameOver() {
+           isGameRunning = false;
+           messageBox.innerHTML = \`Game Over! Score: \${score}<br><br>Click anywhere to play again.\`;
+           messageBox.style.display = 'block';
+           gameContainer.style.cursor = 'default';
+       }
+
+
+       function showIntroMessage() {
+           messageBox.innerHTML = 'Welcome to the 3D FPS Survival Game!<br>WASD to move, Space to jump, Mouse to look, Click to shoot.<br><br>Click anywhere to start!';
+           messageBox.style.display = 'block';
+       }
+
+
+       function startGame() {
+           if (isGameRunning) return;
+           score = 0;
+           health = 100;
+           updateUI();
+           isGameRunning = true;
+           messageBox.style.display = 'none';
+           gameContainer.style.cursor = 'none';
+           lastSpawnTime = Date.now();
+
+
+           // Clear existing enemies
+           enemies.forEach(enemy => {
+               scene.remove(enemy.mesh);
+               world.removeBody(enemy.body);
+           });
+           enemies = [];
+          
+           // Set player position to a random spot and high enough to fall onto the terrain
+           const startX = (Math.random() - 0.5) * (mapSize - 10);
+           const startZ = (Math.random() - 0.5) * (mapSize - 10);
+           playerBody.position.set(startX, 5, startZ);
+       }
+
+
+       // --- Event Listeners and Animation Loop ---
+       function addEventListeners() {
+           // Mouse movement for camera rotation
+           let isPointerLocked = false;
+           gameContainer.addEventListener('click', () => {
+               if (!isPointerLocked) {
+                   gameContainer.requestPointerLock();
+                   if (!isGameRunning) {
+                       startGame();
+                   }
+               }
+           });
+
+
+           document.addEventListener('pointerlockchange', () => {
+               isPointerLocked = document.pointerLockElement === gameContainer;
+               gameContainer.style.cursor = isPointerLocked ? 'none' : 'default';
+           });
+
+
+           document.addEventListener('mousemove', (event) => {
+               if (isPointerLocked && isGameRunning) {
+                   const rotationSpeed = 0.002;
+                   const euler = new THREE.Euler(0, 0, 0, 'YXZ');
+                   euler.setFromQuaternion(camera.quaternion);
+                   euler.y -= event.movementX * rotationSpeed;
+                   euler.x -= event.movementY * rotationSpeed;
+                   euler.x = Math.max(-Math.PI / 2, Math.min(Math.PI / 2, euler.x));
+                   camera.quaternion.setFromEuler(euler);
+               }
+           });
+
+
+           // Player movement
+           document.addEventListener('keydown', (event) => {
+               keys[event.key.toLowerCase()] = true;
+           });
+           document.addEventListener('keyup', (event) => {
+               keys[event.key.toLowerCase()] = false;
+           });
+
+
+           // Automatic shooting listeners
+           window.addEventListener('mousedown', () => {
+               isShooting = true;
+           });
+           window.addEventListener('mouseup', () => {
+               isShooting = false;
+           });
+
+
+           // Handle window resize
+           window.addEventListener('resize', () => {
+               camera.aspect = window.innerWidth / window.innerHeight;
+               camera.updateProjectionMatrix();
+               renderer.setSize(window.innerWidth, window.innerHeight);
+           });
+       }
+
+
+       // The main game loop
+       function animate() {
+           requestAnimationFrame(animate);
+
+
+           if (isGameRunning) {
+               // Update player position based on keys
+               const moveSpeed = 5;
+               const forward = new THREE.Vector3(0, 0, -1).applyQuaternion(camera.quaternion);
+               const right = new THREE.Vector3(1, 0, 0).applyQuaternion(camera.quaternion);
+               const velocity = new CANNON.Vec3(0, playerBody.velocity.y, 0);
+
+
+               if (keys['w']) {
+                   velocity.x += forward.x * moveSpeed;
+                   velocity.z += forward.z * moveSpeed;
+               }
+               if (keys['s']) {
+                   velocity.x -= forward.x * moveSpeed;
+                   velocity.z -= forward.z * moveSpeed;
+               }
+               if (keys['a']) {
+                   velocity.x -= right.x * moveSpeed;
+                   velocity.z -= right.z * moveSpeed;
+               }
+               if (keys['d']) {
+                   velocity.x += right.x * moveSpeed;
+                   velocity.z += right.z * moveSpeed;
+               }
+
+
+               if (keys[' ']) {
+                   // Jump
+                   if (canJump) {
+                       playerBody.velocity.y = 5; // Jump speed
+                       canJump = false;
+                   }
+               }
+
+
+               playerBody.velocity.x = velocity.x;
+               playerBody.velocity.z = velocity.z;
+
+
+               // Sync camera position with player body
+               camera.position.copy(playerBody.position);
+              
+               // Call the shoot function if the mouse is held down
+               if (isShooting) {
+                   shoot();
+               }
+
+
+               // Update physics
+               world.step(timeStep);
+
+
+               // Update enemies
+               updateEnemies();
+              
+               // Spawn new enemies based on time
+               if (Date.now() - lastSpawnTime > spawnInterval) {
+                   spawnEnemy();
+                   lastSpawnTime = Date.now();
+               }
+           }
+
+
+           // Render the scene
+           renderer.render(scene, camera);
+       }
+
+
+       // Start the game on window load
+       window.onload = function() {
+           init();
+           animate();
+       };
+
+
+   </script>
+</body>
+</html>`;
+
+        // Function to download the game file
+        function downloadGame() {
+            const blob = new Blob([gameCode], { type: 'text/html' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.downloa
